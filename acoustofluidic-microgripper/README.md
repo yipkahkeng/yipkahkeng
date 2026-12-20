@@ -51,12 +51,9 @@ The prototype sits underwater above the piezoelectric disc. The disc applies con
 ## What this project taught me
 
 - Setting up and debugging lab hardware until it gives repeatable results
-- Using measurements to find *why* a design fails, then changing the design to fix it
+- Using measurements to find why a design fails, then changing the design to fix it
 - Turning experimental footage into clear, quantitative results
 
-> Only material cleared for public release is included here.
-Page 2: name it acoustofluidic-microgripper/1-fabrication/README.md
-markdown
 # 1 · Fabrication
 
 [← Back to project overview](..)
