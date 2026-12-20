@@ -19,7 +19,7 @@ Frequency-tunable positioning	12.3 kHz, 13.5 kHz	[what changed between the two]
 In-situ rotation	14 kHz	[e.g. rotation speed, if measured]
 On-demand release	[frequency / method]	
 <!-- Optional: 2–3 still frames or a plot of bubble oscillation / displacement vs. frequency -->
-What I did
+What is done
 
 1. Fabrication
 
