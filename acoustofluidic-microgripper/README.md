@@ -1,45 +1,181 @@
-Acoustofluidic Micro-Gripper End-Effectors, Sound-driven micro-grippers that open, close, rotate and release micro-objects, with no wires or motors on the gripper itself.
+# Acoustofluidic Micro-Gripper End-Effectors
 
-National Defence Science and Technology Park, Haidian District, Beijing Municipality · Nov 2025 – Jun 2026
+**A sound-driven micro-gripper that grips, moves, rotates and releases microscopic objects, controlled only by changing the acoustic frequency.**
 
-<!-- Put your best GIF here: gripper opening and closing at ~9.1 kHz -->
+National Defence Science and Technology Park, Beijing · Nov 2025 – Jun 2026
 
-Gripper open-close demo
+![Open-close demo](2-open-close/demo.gif)
 
-The idea
+---
 
-At the micro scale, ordinary grippers are hard to build and hard to drive. This project uses sound instead: a piezoelectric actuator excites microbubbles trapped in a 3D-printed structure, and their oscillation moves the gripper. Different drive frequencies give different behaviours, so one input signal can select grip, move, rotate or release.
+## Overview
 
-Results
-Function	Drive frequency	Notes
-Stable open–close	9.0 – 9.2 kHz	40 Vpp
-Frequency-tunable positioning	12.3 kHz, 13.5 kHz	[what changed between the two]
-In-situ rotation	14 kHz	[e.g. rotation speed, if measured]
-On-demand release	[frequency / method]	
-<!-- Optional: 2–3 still frames or a plot of bubble oscillation / displacement vs. frequency -->
-What is done
+This project develops a **flexible acoustofluidic micro-gripper** for precise manipulation of microscopic objects. It uses **microbubble resonance** and **secondary Bjerknes forces** to manipulate objects without contact.
 
-1. Fabrication
+The key idea is a **wire-hinge** design: two 3D-printed modules connected by a thin copper wire. Changing the acoustic excitation frequency lets the same end-effector:
 
-Printed micro-scale parts on a BMF nanoArch S130 (PμSL): 10 μm layers, 2 μm optical resolution
-Post-processing: IPA immersion → ultrasonic cleaning → UV curing
+- **Open and close** for stable micro-grasping
+- **Move** objects to different positions
+- **Rotate** grasped objects in situ
+- **Release** objects on demand
 
-2. Test rig: built and operated
+Experiments showed each function at its own drive frequency. The end-effector performed stable, controllable and repeatable micromanipulation without significant structural deformation.
 
-Signal generator → piezoelectric actuator → sample chamber
-Optical microscope + high-speed camera to capture bubble oscillation and structural motion
-[Add a photo or simple diagram of the setup: test-rig.jpg]
+**Potential applications:** single-cell manipulation, embryo handling, targeted drug delivery and precision micro-assembly.
 
-3. Testing, failure analysis and redesign
+## The project in 5 parts
 
-Prototype 1: claw-like gripper. Failure mode: [what went wrong, e.g. inconsistent closing / bubble loss / jaw stuck]
-Diagnosis: [how you worked it out from the high-speed footage]
-Prototype 2: wire-hinge design. [why it fixed the problem] → more reliable open–close
-What this project taught me
-Setting up and debugging lab hardware until it gives repeatable results
-Using measurements to find why a design fails, then changing the design to fix it
-Turning experimental footage into clear, quantitative results
-What's in this folder
-README.md: this page
-open-close.gif, test-rig.jpg: demo clip and setup photo
-[any other photos, GIFs, scripts or a poster PDF, if allowed]
+| # | Part | What it shows | Drive |
+|---|---|---|---|
+| 1 | [**Fabrication**](1-fabrication) | Design, PμSL micro 3D printing, post-processing, claw → wire-hinge redesign | |
+| 2 | [**Open–close motion**](2-open-close) | Stable, repeatable opening and closing | 9.0 – 9.2 kHz, 40 Vpp |
+| 3 | [**Gripping**](3-gripping) | Grabbing and releasing a micro-object on demand | [frequency] |
+| 4 | [**Displacement**](4-displacement) | Moving the gripper to different positions by tuning frequency | 12.3 kHz, 13.5 kHz |
+| 5 | [**Rotation**](5-rotation) | Rotating in place | 14 kHz |
+
+Click a part to see its videos and details.
+
+## Test rig
+
+Signal generator → piezoelectric actuator → sample chamber, observed with an optical microscope and a high-speed camera to capture bubble oscillation and structural motion.
+
+## What this project taught me
+
+- Setting up and debugging lab hardware until it gives repeatable results
+- Using measurements to find *why* a design fails, then changing the design to fix it
+- Turning experimental footage into clear, quantitative results
+
+> Only material cleared for public release is included here.
+Page 2: name it acoustofluidic-microgripper/1-fabrication/README.md
+markdown
+# 1 · Fabrication
+
+[← Back to project overview](..)
+
+## Design
+
+![CAD design](design.jpg)
+
+[One or two sentences: what the structure is, where the bubbles are trapped, rough size.]
+
+## Printing
+
+Parts were printed on a **BMF nanoArch S130** (projection micro-stereolithography, PμSL):
+- 10 μm layer thickness
+- 2 μm optical resolution
+
+![Printed parts](printed-parts.jpg)
+
+## Post-processing
+
+IPA immersion → ultrasonic cleaning → UV curing
+
+![Close-up of printed structures](close-up.jpg)
+
+## Redesign: claw → wire-hinge
+
+- **Prototype 1: claw-like gripper.** Failure mode: [what went wrong]
+- **How I found it:** [what the high-speed footage showed]
+- **Prototype 2: wire-hinge.** Two 3D-printed modules connected by a thin copper wire, which acts as a flexible hinge. [Why it works better.] → stable, repeatable open–close without significant structural deformation
+
+![Wire-hinge structures](wire-hinge.jpg)
+
+## Equipment
+
+![Equipment](equipment.jpg)
+Page 3: name it acoustofluidic-microgripper/2-open-close/README.md
+markdown
+# 2 · Open–close motion
+
+[← Back to project overview](..)
+
+![Open–close demo](demo.gif)
+
+**Drive signal:** 9.0 – 9.2 kHz, 40 Vpp
+
+## Second view
+
+![Open–close, second view](demo-2.gif)
+
+## What happens
+
+The gripper opens and closes steadily while the signal is applied. [Add: how fast, how repeatable, what happens outside this frequency range.]
+
+## Frame sequence
+
+![Open–close frame sequence](sequence.jpg)
+
+[Caption: what each frame shows, e.g. t = 0 ms, 5 ms, 10 ms …]
+
+## Full video
+
+[▶ Video 1](open-close.mp4) · [▶ Video 2](open-close-2.mp4)
+Page 4: name it acoustofluidic-microgripper/3-gripping/README.md
+markdown
+# 3 · Gripping
+
+[← Back to project overview](..)
+
+![Gripping demo](demo.gif)
+
+**Drive signal:** [frequency, voltage]
+
+## What happens
+
+The gripper closes around a micro-object, holds it, and releases it on demand. [Add: what the object is, its size, how release is triggered.]
+
+## Frame sequence
+
+![Gripping frame sequence](sequence.jpg)
+
+[Caption: what each frame shows, e.g. t = 0 ms, 5 ms, 10 ms …]
+
+## Full video
+
+[▶ Download the full-quality video](gripping.mp4)
+Page 5: name it acoustofluidic-microgripper/4-displacement/README.md
+markdown
+# 4 · Displacement
+
+[← Back to project overview](..)
+
+![Displacement demo](demo.gif)
+
+**Drive signal:** 12.3 kHz and 13.5 kHz
+
+## What happens
+
+Tuning the drive frequency moves the gripper to different positions. [Add: what changes between 12.3 and 13.5 kHz, distance moved.]
+
+## Frame sequence
+
+![Displacement frame sequence](sequence.jpg)
+
+[Caption: what each frame shows, e.g. t = 0 ms, 5 ms, 10 ms …]
+
+## Full video
+
+[▶ Download the full-quality video](displacement.mp4)
+Page 6: name it acoustofluidic-microgripper/5-rotation/README.md
+markdown
+# 5 · Rotation
+
+[← Back to project overview](..)
+
+![Rotation demo](demo.gif)
+
+**Drive signal:** 14 kHz
+
+## What happens
+
+At 14 kHz the gripper rotates in place. [Add: rotation speed or direction, if measured.]
+
+## Frame sequence
+
+![Rotation frame sequence](sequence.jpg)
+
+[Caption: what each frame shows, e.g. t = 0 ms, 5 ms, 10 ms …]
+
+## Full video
+
+[▶ Download the full-quality video](rotation.mp4)
