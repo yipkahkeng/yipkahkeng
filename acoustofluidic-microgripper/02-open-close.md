@@ -24,5 +24,5 @@ Each time the two blocks close and open, they push water out of the gap between 
 
 <img src="open-close-snapshots.jpg" width="700">
 
-*Snapshots of particles dispersing from the blocks over time [add timings, e.g. t = 0, 0.5 s, 1 s …]*
+
 
