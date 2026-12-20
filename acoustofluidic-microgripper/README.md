@@ -26,7 +26,7 @@ Experiments showed each function at its own drive frequency. The end-effector pe
 ## The project in 6 parts
 
 | # | Part | What it shows |
-|---|---|---|---|
+|---|---|---|
 | 1 | [**Fabrication**](01-fabrication.md) | Design, PμSL micro 3D printing, post-processing, claw → wire-hinge redesign |
 | 2 | [**Open–close motion**](02-open-close.md) | Stable, repeatable opening and closing |
 | 3 | [**Gripping**](03-gripping.md) | Grabbing a micro-object |
