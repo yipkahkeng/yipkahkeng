@@ -38,7 +38,15 @@ Click a part to see its videos and details.
 
 ## Test rig
 
-Signal generator → piezoelectric actuator → sample chamber, observed with an optical microscope and a high-speed camera to capture bubble oscillation and structural motion.
+The test rig lets me drive the wire-hinge end-effector acoustically and watch it move in real time.
+
+**Signal chain:** signal generator → high-voltage amplifier → piezoelectric disc → water → end-effector
+
+**Imaging:** inverted optical microscope + high-speed camera
+
+The prototype sits underwater above the piezoelectric disc. The disc applies controlled acoustic excitation, and the microscope and high-speed camera record the micro-scale structure, bubble oscillation and gripper motion.
+
+![Test rig](test-rig.jpg)
 
 ## What this project taught me
 
