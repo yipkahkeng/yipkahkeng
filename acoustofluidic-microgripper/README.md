@@ -23,16 +23,16 @@ Experiments showed each function at its own drive frequency. The end-effector pe
 
 **Potential applications:** single-cell manipulation, embryo handling, targeted drug delivery and precision micro-assembly.
 
-## The project in 5 parts
+## The project in 6 parts
 
 | # | Part | What it shows | Drive |
 |---|---|---|---|
-| 1 | [**Fabrication**](1-01-fabrication) | Design, PμSL micro 3D printing, post-processing, claw → wire-hinge redesign | |
-| 2 | [**Open–close motion**](2-02-open-closemotion) | Stable, repeatable opening and closing | 9.0 – 9.2 kHz, 40 Vpp |
-| 3 | [**Gripping**](3-03-gripping) | Grabbing and releasing a micro-object on demand | [frequency] |
-| 4 | [**Displacement**](4-04-particledisplacement) | Moving the gripper to different positions by tuning frequency | 12.3 kHz, 13.5 kHz |
-| 5 | [**Rotation**](5-05-rotation) | Rotating in place | 14 kHz |
-| 6 | [**Release**](6-06-release) | Frequency-triggered release
+| 1 | [**Fabrication**](01-fabrication.md) | Design, PμSL micro 3D printing, post-processing, claw → wire-hinge redesign | |
+| 2 | [**Open–close motion**](02-open-close.md) | Stable, repeatable opening and closing | 9.0 – 9.2 kHz, 40 Vpp |
+| 3 | [**Gripping**](03-gripping.md) | Grabbing a micro-object | [frequency] |
+| 4 | [**Particle displacement**](04-displacement.md) | Moving the object to different positions by tuning frequency | 12.3 kHz, 13.5 kHz |
+| 5 | [**Rotation**](05-rotation.md) | Rotating the grasped object in place | 14 kHz |
+| 6 | [**Release**](06-release.md) | Frequency-triggered release | [frequency] |
 
 Click a part to see its videos and details.
 
