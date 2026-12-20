@@ -4,7 +4,7 @@
 
 Robotics Team Design Project · MSc Robotics & AI, University of Glasgow · Webots simulation
 
-> 🚧 **Status: Semester 1 complete.** The goalkeeper works as a standalone demo. Semester 2 (from Jan 2027) will integrate it into the team's full 2v2 match.
+> 🚧 **Status: Semester 1 complete.** The goalkeeper works as a standalone demo. Semester 2 (from Jan 2027) will integrate it into the team's full 2v2 and subsequently 4v4 match, then progressing into the hardware part.
 
 <img src="goalkeeper-save.gif" width="600">
 
