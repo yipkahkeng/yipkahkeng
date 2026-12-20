@@ -48,6 +48,12 @@ The prototype sits underwater above the piezoelectric disc. The disc applies con
 
 ![Test rig](test-rig.jpg)
 
+**(a)** Computer running the camera software, with a live view of the end-effector  
+**(b)** Inverted optical microscope with the high-speed camera  
+**(c)** [Micromanipulator / holder used to position the prototype]  
+**(d)** Microscope stage: the piezoelectric disc and the water-filled sample area holding the end-effector  
+**(e)** Signal generator (top) and high-voltage amplifier (bottom), which drive the piezoelectric disc
+
 ## What this project taught me
 
 - Setting up and debugging lab hardware until it gives repeatable results
