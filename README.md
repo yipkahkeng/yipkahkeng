@@ -4,10 +4,12 @@
 
 I'm looking for **customer-facing technical roles**: Field Application Engineer, Solutions / Sales Engineer, or technical presales. I enjoy the space between the engineering team and the customer: understanding what the customer actually needs, showing how the technology solves it, and getting it working on site.
 
-**What I bring:**
+- **What I bring:**
 - 🔧 **Hands-on technical depth:** robotics, control, acoustic actuation, micro 3D printing, Python / PyTorch
+- 🤖 **Interest in industrial robotics & automation:** getting robots working in real environments, not just in the lab
+- 🧪 **Testing, validation & troubleshooting:** set up a full test rig, validated a SolidWorks simulation against real tests, and found and fixed why my first design failed
+- 🔗 **Integration:** combined teammates' modules into one working multi-robot system and fixed the integration bugs (NAO RoboCup project)
 - 🗣️ **Clear communication:** turning complex systems into simple explanations, demos and presentations
-- 🧪 **Troubleshooting:** finding why something fails and fixing it (see the redesign story in my project below)
 - 🌏 **Languages:** English · Chinese (Mandarin) · Cantonese
 
 📍 Glasgow, UK · Open to roles in **Singapore / Malaysia** from Oct 2027
