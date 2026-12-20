@@ -4,7 +4,7 @@
 
 National Defence Science and Technology Park, Beijing · Nov 2025 – Jun 2026
 
-![Open-close demo](2-open-close/demo.gif)
+![Open-close demo](open-close.gif)
 
 ---
 
