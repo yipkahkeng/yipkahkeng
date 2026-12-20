@@ -2,7 +2,7 @@
 
 [← Back to project overview](README.md)
 
-**Drive signal:** [frequency], 40 Vpp
+**Drive signal:** 40 Vpp
 
 ## What it does
 
