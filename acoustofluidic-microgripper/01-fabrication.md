@@ -22,6 +22,8 @@ IPA immersion → ultrasonic cleaning → UV curing
 
 <img src="close-up.jpg" width="500">
 
+*Printed modules under the microscope. The red grids mark where the bubble cavities are.*
+
 ---
 
 ## How I got there: the first prototype failed
