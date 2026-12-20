@@ -1,8 +1,7 @@
 Acoustofluidic Micro-Gripper End-Effectors
-
 Sound-driven micro-grippers that open, close, rotate and release micro-objects, with no wires or motors on the gripper itself.
 
-[Final-year project / research placement] · [Lab or group name], Beijing · Nov 2025 – Jun 2026
+National Defence Science and Technology Park, Haidian District, Beijing Municipality · Nov 2025 – Jun 2026
 
 <!-- Put your best GIF here: gripper opening and closing at ~9.1 kHz -->
 
