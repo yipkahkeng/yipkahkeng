@@ -27,11 +27,12 @@ Experiments showed each function at its own drive frequency. The end-effector pe
 
 | # | Part | What it shows | Drive |
 |---|---|---|---|
-| 1 | [**Fabrication**](1-fabrication) | Design, PμSL micro 3D printing, post-processing, claw → wire-hinge redesign | |
-| 2 | [**Open–close motion**](2-open-close) | Stable, repeatable opening and closing | 9.0 – 9.2 kHz, 40 Vpp |
-| 3 | [**Gripping**](3-gripping) | Grabbing and releasing a micro-object on demand | [frequency] |
-| 4 | [**Displacement**](4-displacement) | Moving the gripper to different positions by tuning frequency | 12.3 kHz, 13.5 kHz |
-| 5 | [**Rotation**](5-rotation) | Rotating in place | 14 kHz |
+| 1 | [**Fabrication**](1-01-fabrication) | Design, PμSL micro 3D printing, post-processing, claw → wire-hinge redesign | |
+| 2 | [**Open–close motion**](2-02-open-closemotion) | Stable, repeatable opening and closing | 9.0 – 9.2 kHz, 40 Vpp |
+| 3 | [**Gripping**](3-03-gripping) | Grabbing and releasing a micro-object on demand | [frequency] |
+| 4 | [**Displacement**](4-04-particledisplacement) | Moving the gripper to different positions by tuning frequency | 12.3 kHz, 13.5 kHz |
+| 5 | [**Rotation**](5-05-rotation) | Rotating in place | 14 kHz |
+| 6 | [**Release**](6-06-release) | Frequency-triggered release
 
 Click a part to see its videos and details.
 
