@@ -26,6 +26,3 @@ Each time the two blocks close and open, they push water out of the gap between 
 
 *Snapshots of particles dispersing from the blocks over time [add timings, e.g. t = 0, 0.5 s, 1 s …]*
 
-## Full videos
-
-[▶ Open–close motion](open-close.mp4) · [▶ Particle dispersion](particle-dispersion.mp4)
