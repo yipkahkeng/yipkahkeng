@@ -8,7 +8,7 @@ I'm looking for **customer-facing technical roles**: Field Application Engineer,
 - 🔧 **Hands-on technical depth:** robotics, control, acoustic actuation, micro 3D printing, Python / PyTorch
 - 🤖 **Interest in industrial robotics & automation:** getting robots working in real environments, not just in the lab
 - 🧪 **Testing, validation & troubleshooting:** set up a full test rig, validated a SolidWorks simulation against real tests, and found and fixed why my first design failed
-- 🔗 **Integration:** combined teammates' modules into one working multi-robot system and fixed the integration bugs (NAO RoboCup project)
+- 🔗 **Integration:** combined teammates' modules into one working multi-robot system and fixed the integration bugs 
 - 🗣️ **Clear communication:** turning complex systems into simple explanations, demos and presentations
 - 🌏 **Languages:** English · Chinese (Mandarin) · Cantonese
 
