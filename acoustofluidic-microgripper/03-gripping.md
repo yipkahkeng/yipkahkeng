@@ -35,6 +35,3 @@ Before testing, I simulated the grasping motion in **SolidWorks**.
 
 The physical test closely matched it: the same smooth inward rotation of both blocks, the same partial-closure stage with a small residual gap, and the same contact between the blocks and the target. **The simulation correctly predicted how the real gripper behaves.**
 
-## Full video
-
-[▶ Download the full-quality video](gripping.mp4)
