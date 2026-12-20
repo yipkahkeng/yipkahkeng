@@ -27,7 +27,13 @@ The middle frame shows an intermediate stage, with a small gap left between the 
 
 ## Matches the simulation
 
-Before testing, I simulated the grasping motion in **SolidWorks**. The physical test closely matched it: the same smooth inward rotation of both blocks, the same partial-closure stage with a small residual gap, and the same contact between the blocks and the target. **The simulation correctly predicted how the real gripper behaves.**
+Before testing, I simulated the grasping motion in **SolidWorks**.
+
+<img src="gripping-simulation.jpg" width="700">
+
+*SolidWorks motion simulation of the grasping sequence*
+
+The physical test closely matched it: the same smooth inward rotation of both blocks, the same partial-closure stage with a small residual gap, and the same contact between the blocks and the target. **The simulation correctly predicted how the real gripper behaves.**
 
 ## Full video
 
