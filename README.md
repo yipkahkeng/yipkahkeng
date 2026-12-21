@@ -2,7 +2,7 @@
 
 **Engineer who enjoys explaining technology to people.** MSc Robotics & AI @ University of Glasgow · BSc Mechatronics Engineering, Beijing Institute of Technology
 
-I'm looking for **customer-facing technical roles**: Field Application Engineer, Solutions / Sales Engineer, or technical presales. I enjoy the space between the engineering team and the customer: understanding what the customer actually needs, showing how the technology solves it, and getting it working on site.
+I'm looking for **customer-facing technical roles**: Field Application Engineer, Solutions / Sales Engineer, or technical presales which are related in the applied global services sector. I enjoy the space between the engineering team and the customer: understanding what the customer actually needs, showing how the technology solves it, and getting it working on site.
 
 **What I bring:**
 - 🔧 **Hands-on technical depth:** robotics, control, acoustic actuation, micro 3D printing, Python / PyTorch
